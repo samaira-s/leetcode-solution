@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/samaira-s/leetcode-solution/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/samaira-s/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/samaira-s/leetcode-solution/tree/master/1768-merge-strings-alternately) |
+| [1844-replace-all-digits-with-characters](https://github.com/samaira-s/leetcode-solution/tree/master/1844-replace-all-digits-with-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/samaira-s/leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
 ## Sliding Window
 |  |
